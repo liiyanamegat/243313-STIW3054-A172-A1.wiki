@@ -1,5 +1,3 @@
-Welcome to the 243313-STIW3054-A172-A1 wiki!
-
 | No | Matric_Number | Name                                    | Supervisor                                |
 |:--:|:-------------:|-----------------------------------------|-------------------------------------------|
 |  1 |     218780    | SAFFREE MA                              | Dr Amran Ahmad                            |
